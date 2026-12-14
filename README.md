@@ -26,7 +26,7 @@ If the installer doesn't download automatically, [download it manually](https://
 
 # Disclaimer
 The DLLs belong to Microsoft and are extracted from Microsoft's own installer. This project is not affiliated with Microsoft and is provided as-is.
-This program was also vibecoded, so it might be a bit unstable.
+**This program was also vibecoded, so it might be a bit unstable.**
 
 # License
 Released under the [MIT License](LICENSE).
