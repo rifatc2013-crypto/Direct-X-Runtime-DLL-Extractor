@@ -2,7 +2,7 @@
 A Windows batch script that extracts the .dll files from Microsoft's DirectX End-User Runtime (June 2010) and packages them into a .zip file, **without installing DirectX**.
 
 # Why to Use This?
-Usually, the Direct-X-Runtime installer asks for admin permission to install, which if you don't have access to, you can use this workaround to make programs that require Direct-X-Runtime function.
+Usually, the Direct-X-Runtime installer asks for admin permission to install, which if you don't have access to, you can use this workaround to make programs that require Direct-X-Runtime work.
 
 # Requirements
 - Windows 10 (build 17063 or newer) or Windows 11
